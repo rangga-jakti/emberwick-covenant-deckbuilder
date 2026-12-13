@@ -6,7 +6,7 @@ import { advanceMap, enterNode, newRun, startBattle } from './engine.js';
 
 export function stageShot(name) {
   const run = newRun(12);
-  run.relics = ['brasswick', 'ashheart'];
+  run.relics = ['brasswick', 'ashheart', 'tallowskin'];
   run.gold = 148;
   run.deck.push(
     { id: 'brand', up: true }, { id: 'pyre', up: false },
@@ -34,7 +34,8 @@ export function stageShot(name) {
   const b = run.battle;
   run.hp = name === 'boss' ? 38 : 51;
   b.enemy.hp = Math.round(b.enemy.maxHp * (name === 'boss' ? 0.46 : 0.58));
-  b.enemy.block = 0;
+  b.enemy.block = 9;
+  b.enemy.weak = 2;
   b.turn = name === 'boss' ? 6 : 4;
   b.heat = 8; // overheated: burning frame, cracked card edges
   b.energy = 3;
@@ -42,8 +43,8 @@ export function stageShot(name) {
   b.strength = 2;
   b.hand = [
     { id: 'inferno', up: false }, { id: 'brand', up: true },
-    { id: 'wall', up: false }, { id: 'tinder', up: false },
-    { id: 'crackle', up: false },
+    { id: 'pyre', up: true }, { id: 'wall', up: false },
+    { id: 'tinder', up: false }, { id: 'crackle', up: false },
   ];
   b.draw = run.deck.slice(0, 6).map(c => ({ ...c }));
   b.discard = run.deck.slice(6, 11).map(c => ({ ...c }));
@@ -62,7 +63,7 @@ export function stageShot(name) {
     sparks,
     floaters: [
       { label: '-11 KINDLE', x: 930, y: 196, color: '#ffb347', life: 999 },
-      { label: 'OVERHEATED +3', x: 596, y: 164, color: '#ff7a2f', life: 999 },
+      { label: 'OVERHEATED +3', x: 300, y: 112, color: '#ff7a2f', life: 999 },
     ],
   };
   return { run, ui };

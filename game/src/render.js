@@ -451,8 +451,8 @@ function renderBattle(ctx, run, t, ui, zones) {
   // Hand: fanned cards along the bottom, hovered card raised.
   const n = b.hand.length;
   const cw = 158, ch = 210;
-  const spread = Math.min(150, n > 1 ? 760 / (n - 1) : 0);
-  const startX = 640 - (spread * (n - 1)) / 2 - cw / 2;
+  const spread = Math.min(n > 5 ? 140 : 150, n > 1 ? 760 / (n - 1) : 0);
+  const startX = (n > 5 ? 610 : 640) - (spread * (n - 1)) / 2 - cw / 2;
   b.hand.forEach((inst, i) => {
     const hovered = ui.hoverCard === i;
     const x = startX + i * spread;
@@ -598,7 +598,7 @@ function renderTitle(ctx, run, t, ui, zones) {
   drawKeeper(ctx, 640, 330, t, false);
   text(ctx, 'EMBERWICK', 640, 118, 84, GOLD);
   text(ctx, 'C O V E N A N T', 640, 182, 40, BONE);
-  text(ctx, '18 cards - 12 rooms - 1 candle', 640, 232, 24, EMBER);
+  text(ctx, '20 cards - 12 rooms - 1 candle', 640, 232, 24, EMBER);
   text(ctx, 'A roguelike deckbuilder where burning your own cards is the weapon.',
        640, 452, 21, '#e9dcff');
   text(ctx, 'Play cards with mouse or 1-9. Press K to KINDLE: burn a card for damage and Heat.',
