@@ -1,4 +1,4 @@
-# EMBERWICK: burn your own cards to overheat, every attack +3 while the candle bites back 2 HP. 20 cards (40 forms), pick 1 of 3 from a 17-card pool (680 trios), 7 enemies, 23 intents, 6 relics, 12 rooms + boss.
+# EMBERWICK: burn your own cards to overheat, attacks +3, candle bites back 2 HP, must never go out. 20 cards (40 forms), pick 1 of 3 from 17 (680 trios), 7 enemies, 23 intents, 6 relics, 12 rooms+boss.
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 [![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rangga-jakti/emberwick-covenant-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
