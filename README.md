@@ -1,4 +1,4 @@
-# Emberwick Covenant: 18 cards, 12 rooms, 1 candle
+# EMBERWICK: burn your own cards to overheat, every attack +3 while the candle bites back. 18 cards (36 forms), 7 enemies, 6 relics, 12 rooms, 1 candle that must never go out.
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 [![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rangga-jakti/emberwick-covenant-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
