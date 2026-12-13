@@ -1,4 +1,4 @@
-# EMBERWICK: burn your own cards to overheat, every attack +3 while the candle bites back. 18 cards (36 forms), 7 enemies, 6 relics, 12 rooms, 1 candle that must never go out.
+# EMBERWICK: burn your own cards to overheat, every attack +3 while the candle bites back 2 HP. 20 cards (40 forms), pick 1 of 3 from a 17-card pool (680 trios), 7 enemies, 23 intents, 6 relics, 12 rooms + boss.
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 [![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rangga-jakti/emberwick-covenant-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
@@ -42,14 +42,16 @@ the deterministic screenshot scenes used for the entry screenshots.
 
 ## The run
 
-- **18 cards** across starter, common, uncommon and rare, every one with
-  a Kindle Burn value printed on its face, and a `+` upgrade from rests.
-- **7 enemies** with readable intents: a huge ATTACK / BLOCK / STRENGTH
-  bubble over each silhouette tells you exactly what is coming.
+- **20 cards (40 forms)** across starter, common, uncommon and rare,
+  every one with a Kindle Burn value printed on its face, and a `+`
+  upgrade from rests. Rewards pick 1 of 3 from a 17-card pool, so
+  680 different reward trios can be offered.
+- **7 enemies, 23 intents**: a huge ATTACK / BLOCK / STRENGTH bubble
+  over each silhouette tells you exactly what is coming.
 - **12 rooms plus the boss**: 4 tiers of 3 branching rooms, then the
   Unlit Saint with a halo of unlit candles.
-- **6 relics** from elites and the shop, gold, healing, card rewards
-  (choose 1 of 3), and a deck that visibly grows.
+- **6 relics** from elites and the shop, gold, healing, card rewards,
+  and a deck that visibly grows.
 - **Readable in half a second**: bone-white card text on violet, ember
   orange for everything interactive, the Heat gauge is a candle whose
   wax level and flame are the number. Overheating burns the screen
